@@ -599,7 +599,7 @@
   |  #  | Name                        | Address                                    | Note                               |
   | :-: | :-------------------------- | :----------------------------------------- | :--------------------------------- |
   |  1  | Comet                       | 0x207158a267CBD2598BB3d611D8CBdEE2709F2F8C | Main market contract               |
-  |  2  | Comet Implementation        | 0x1D6f91b4452f74765a2e0D3ad3791C9E270bC40d | Implementation contract            |
+  |  2  | Comet Implementation        | 0xBBB5FE2DB0779bD2F8B138a829E2ADed0e186CD4 | Implementation contract            |
   |  3  | Comet Extension             | 0x0eB77E9afA9655118B14BfB6E72180E7D3B21EE2 | Extension delegate contract        |
   |  4  | Configurator                | 0xd61c0169e931381fb3cC4B40316805333808c1Fa | Market configurator                |
   |  5  | Configurator Implementation | 0xD6f954090a1614b29AeaD322819100bb236960C4 | Configurator implementation        |
@@ -1566,4 +1566,4 @@
 
 ---
 
-*Last updated:* 2026-12-10 02:09:06.668 UTC
+*Last updated:* 2026-12-11 05:07:50.626 UTC

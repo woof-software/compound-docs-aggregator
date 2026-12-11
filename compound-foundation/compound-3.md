@@ -18,7 +18,7 @@ deployments:
     blockscan_origin: 'https://etherscan.io/'
     contracts:
       ciUSDCv3: '0x207158a267CBD2598BB3d611D8CBdEE2709F2F8C'
-      ciUSDCv3 Implementation: '0x1D6f91b4452f74765a2e0D3ad3791C9E270bC40d'
+      ciUSDCv3 Implementation: '0xBBB5FE2DB0779bD2F8B138a829E2ADed0e186CD4'
       ciUSDCv3 Ext: '0x0eB77E9afA9655118B14BfB6E72180E7D3B21EE2'
       Configurator: '0xd61c0169e931381fb3cC4B40316805333808c1Fa'
       Configurator Implementation: '0xD6f954090a1614b29AeaD322819100bb236960C4'
@@ -73,8 +73,8 @@ deployments:
         Liquidation CF Raw: '860000000000000000'
         Liquidation Penalty: '10.00%'
         Liquidation Penalty Raw: '900000000000000000'
-        Supply Cap: '150'
-        Supply Cap Raw: '15000000000'
+        Supply Cap: '180'
+        Supply Cap Raw: '18000000000'
         Price Feed: '0xc8E4c3F58d5FC4409522503927Ecea057EbbA1fc'
   Ethereum Mainnet - USDC Base:
     tab_text: Mainnet USDC
@@ -2630,7 +2630,7 @@ The network deployment artifacts with contract addresses are available in the [C
 The v3 proxy is the only address to be used to interact with a Compound III instance. It is the first address listed in each of the tabs below. To generate the proper [Comet Interface ABI](/public/files/comet-interface-abi-98f438b.json){:target="_blank"} (`CometInterface.sol`), compile the Comet project using `yarn compile`.
 
 <br />
-> **Note:** The deployment data shown below is sourced from the [compound-docs-aggregator](https://github.com/woof-software/compound-docs-aggregator){:target="_blank"} repository. Data collected on: **2026-11-27 20:34:20.025 UTC**.
+> **Note:** The deployment data shown below is sourced from the [compound-docs-aggregator](https://github.com/woof-software/compound-docs-aggregator){:target="_blank"} repository. Data collected on: **2026-12-11 05:07:50.638 UTC**.
 
 <div id="networks-widget-container"></div>
 
