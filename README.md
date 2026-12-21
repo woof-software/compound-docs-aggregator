@@ -657,7 +657,7 @@
   |  7  | Comet Factory               | 0x1fA408992e74A42D1787E28b880C451452E8C958 | Factory contract                   |
   |  8  | Rewards                     | 0x1B0e765F6224C21223AeA2af16c1C46E38885a40 | Rewards contract                   |
   |  9  | Bulker                      | 0xa397a8C2086C554B531c02E29f3291c9704B00c7 | Bulker contract                    |
-  |  10 | Governor                    | 0x309a862bbC1A00e45506cB8A802D1ff10004c8C0 | Governance contract                |
+  |  10 | Governor                    | 0xefeD08b791423C7D7937507Cf840E86a7ddC11c1 | Governance contract                |
   |  11 | Timelock                    | 0x6d903f6003cca6255D85CcA4D3B5E5146dC33925 | Timelock contract                  |
   |  12 | COMP                        | 0xc00e94cb662c3520282e6f5717214004a7f26888 | COMP Token                         |
   |  12 | SVR Fee Recipient           | 0xd9496f2a3fd2a97d8a4531d92742f3c8f53183cb | SVR protocol fee recipient address |
@@ -717,7 +717,7 @@
   |  7  | Comet Factory               | 0x1fA408992e74A42D1787E28b880C451452E8C958 | Factory contract                   |
   |  8  | Rewards                     | 0x1B0e765F6224C21223AeA2af16c1C46E38885a40 | Rewards contract                   |
   |  9  | Bulker                      | 0xa397a8C2086C554B531c02E29f3291c9704B00c7 | Bulker contract                    |
-  |  10 | Governor                    | 0x309a862bbC1A00e45506cB8A802D1ff10004c8C0 | Governance contract                |
+  |  10 | Governor                    | 0xefeD08b791423C7D7937507Cf840E86a7ddC11c1 | Governance contract                |
   |  11 | Timelock                    | 0x6d903f6003cca6255D85CcA4D3B5E5146dC33925 | Timelock contract                  |
   |  12 | COMP                        | 0xc00e94cb662c3520282e6f5717214004a7f26888 | COMP Token                         |
   |  12 | SVR Fee Recipient           | 0xd9496f2a3fd2a97d8a4531d92742f3c8f53183cb | SVR protocol fee recipient address |
@@ -774,7 +774,7 @@
   |  7  | Comet Factory               | 0x1fA408992e74A42D1787E28b880C451452E8C958 | Factory contract                   |
   |  8  | Rewards                     | 0x1B0e765F6224C21223AeA2af16c1C46E38885a40 | Rewards contract                   |
   |  9  | Bulker                      | 0xa397a8C2086C554B531c02E29f3291c9704B00c7 | Bulker contract                    |
-  |  10 | Governor                    | 0x309a862bbC1A00e45506cB8A802D1ff10004c8C0 | Governance contract                |
+  |  10 | Governor                    | 0xefeD08b791423C7D7937507Cf840E86a7ddC11c1 | Governance contract                |
   |  11 | Timelock                    | 0x6d903f6003cca6255D85CcA4D3B5E5146dC33925 | Timelock contract                  |
   |  12 | COMP                        | 0xc00e94cb662c3520282e6f5717214004a7f26888 | COMP Token                         |
   |  12 | SVR Fee Recipient           | 0xd9496f2a3fd2a97d8a4531d92742f3c8f53183cb | SVR protocol fee recipient address |
@@ -837,7 +837,7 @@
   |  7  | Comet Factory               | 0x1fA408992e74A42D1787E28b880C451452E8C958 | Factory contract                   |
   |  8  | Rewards                     | 0x1B0e765F6224C21223AeA2af16c1C46E38885a40 | Rewards contract                   |
   |  9  | Bulker                      | 0xa397a8C2086C554B531c02E29f3291c9704B00c7 | Bulker contract                    |
-  |  10 | Governor                    | 0x309a862bbC1A00e45506cB8A802D1ff10004c8C0 | Governance contract                |
+  |  10 | Governor                    | 0xefeD08b791423C7D7937507Cf840E86a7ddC11c1 | Governance contract                |
   |  11 | Timelock                    | 0x6d903f6003cca6255D85CcA4D3B5E5146dC33925 | Timelock contract                  |
   |  12 | COMP                        | 0xc00e94cb662c3520282e6f5717214004a7f26888 | COMP Token                         |
   |  12 | SVR Fee Recipient           | 0xd9496f2a3fd2a97d8a4531d92742f3c8f53183cb | SVR protocol fee recipient address |
@@ -888,7 +888,7 @@
   |  7  | Comet Factory               | 0xBa8F83ffFC7097CBcD89fe323D31753CfaC33867 | Factory contract                   |
   |  8  | Rewards                     | 0x1B0e765F6224C21223AeA2af16c1C46E38885a40 | Rewards contract                   |
   |  9  | Bulker                      | 0xa397a8C2086C554B531c02E29f3291c9704B00c7 | Bulker contract                    |
-  |  10 | Governor                    | 0x309a862bbC1A00e45506cB8A802D1ff10004c8C0 | Governance contract                |
+  |  10 | Governor                    | 0xefeD08b791423C7D7937507Cf840E86a7ddC11c1 | Governance contract                |
   |  11 | Timelock                    | 0x6d903f6003cca6255D85CcA4D3B5E5146dC33925 | Timelock contract                  |
   |  12 | COMP                        | 0xc00e94cb662c3520282e6f5717214004a7f26888 | COMP Token                         |
   |  12 | SVR Fee Recipient           | 0xd9496f2a3fd2a97d8a4531d92742f3c8f53183cb | SVR protocol fee recipient address |
@@ -952,7 +952,7 @@
   |  7  | Comet Factory               | 0xBa8F83ffFC7097CBcD89fe323D31753CfaC33867 | Factory contract                   |
   |  8  | Rewards                     | 0x1B0e765F6224C21223AeA2af16c1C46E38885a40 | Rewards contract                   |
   |  9  | Bulker                      | 0x2c776041CCFe903071AF44aa147368a9c8EEA518 | Bulker contract                    |
-  |  10 | Governor                    | 0x309a862bbC1A00e45506cB8A802D1ff10004c8C0 | Governance contract                |
+  |  10 | Governor                    | 0xefeD08b791423C7D7937507Cf840E86a7ddC11c1 | Governance contract                |
   |  11 | Timelock                    | 0x6d903f6003cca6255D85CcA4D3B5E5146dC33925 | Timelock contract                  |
   |  12 | COMP                        | 0xc00e94cb662c3520282e6f5717214004a7f26888 | COMP Token                         |
   |  12 | SVR Fee Recipient           | 0xd9496f2a3fd2a97d8a4531d92742f3c8f53183cb | SVR protocol fee recipient address |
@@ -1566,4 +1566,4 @@
 
 ---
 
-*Last updated:* 2026-12-20 16:40:53.790 UTC
+*Last updated:* 2026-12-21 20:42:02.440 UTC
