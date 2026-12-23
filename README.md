@@ -863,12 +863,12 @@
 
 **💰 Collaterals**
 
-  |  #  | Name                   | Symbol  | Address                                    | Decimals | Price Feed                                 |    CF |    LF |     LP | Max Leverage |
-  | :-: | :--------------------- | :------ | :----------------------------------------- | -------: | :----------------------------------------- | ----: | ----: | -----: | -----------: |
-  |  1  | Lombard Staked Bitcoin | LBTC    | 0x8236a87084f8B84306f72007F36F2618A5634494 |        8 | 0x5c29868C58b6e15e2b962943278969Ab6a7D3212 | 73.0% | 75.0% |  5.00% |        3.70x |
-  |  2  | pumpBTC                | pumpBTC | 0xF469fBD2abcd6B9de8E169d128226C0Fc90a012e |        8 | 0x7BaDaB7109afBbF48eCd8d6498CaAcd2630b45B9 | 75.0% | 78.0% | 10.00% |        4.00x |
-  |  3  | USD Coin               | USDC    | 0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48 |        6 | 0x40fCEe8Cdda01522846D197df9d9C1199B1CB1D3 | 80.0% | 85.0% | 10.00% |        5.00x |
-  |  4  | Tether USD             | USDT    | 0xdAC17F958D2ee523a2206206994597C13D831ec7 |        6 | 0x8a5C2E36E02fB1BA95C9a3e96E6E16BbBDae9AAA | 80.0% | 85.0% | 10.00% |        5.00x |
+  |  #  | Name        | Symbol  | Address                                    | Decimals | Price Feed                                 |    CF |    LF |     LP | Max Leverage |
+  | :-: | :---------- | :------ | :----------------------------------------- | -------: | :----------------------------------------- | ----: | ----: | -----: | -----------: |
+  |  1  | Lombard BTC | LBTC    | 0x8236a87084f8B84306f72007F36F2618A5634494 |        8 | 0x5c29868C58b6e15e2b962943278969Ab6a7D3212 | 73.0% | 75.0% |  5.00% |        3.70x |
+  |  2  | pumpBTC     | pumpBTC | 0xF469fBD2abcd6B9de8E169d128226C0Fc90a012e |        8 | 0x7BaDaB7109afBbF48eCd8d6498CaAcd2630b45B9 | 75.0% | 78.0% | 10.00% |        4.00x |
+  |  3  | USD Coin    | USDC    | 0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48 |        6 | 0x40fCEe8Cdda01522846D197df9d9C1199B1CB1D3 | 80.0% | 85.0% | 10.00% |        5.00x |
+  |  4  | Tether USD  | USDT    | 0xdAC17F958D2ee523a2206206994597C13D831ec7 |        6 | 0x8a5C2E36E02fB1BA95C9a3e96E6E16BbBDae9AAA | 80.0% | 85.0% | 10.00% |        5.00x |
 
 </details>
 
@@ -1566,4 +1566,4 @@
 
 ---
 
-*Last updated:* 2026-12-22 18:38:48.382 UTC
+*Last updated:* 2026-12-23 18:33:27.565 UTC
