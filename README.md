@@ -652,9 +652,9 @@
   |  2  | Comet Implementation        | 0x0B07565A8ef48170e15918b251EbD95109B23255 | Implementation contract            |
   |  3  | Comet Extension             | 0xA70a0227028aD005F4Fc9376a82cd1462e3AAedC | Extension delegate contract        |
   |  4  | Configurator                | 0x316f9708bB98af7dA9c68C1C3b5e79039cD336E3 | Market configurator                |
-  |  5  | Configurator Implementation | 0xcFC1fA6b7ca982176529899D99af6473aD80DF4F | Configurator implementation        |
-  |  6  | Comet Admin                 | 0x1EC63B5883C3481134FD50D5DAebc83Ecd2E8779 | Admin contract                     |
-  |  7  | Comet Factory               | 0x1fA408992e74A42D1787E28b880C451452E8C958 | Factory contract                   |
+  |  5  | Configurator Implementation | 0x342C72E043aFB92E2425b6FDdB847eC1F4087097 | Configurator implementation        |
+  |  6  | Comet Admin                 | 0x6eAB7C2e26333037754C5EB53230CC15F2Fa6ff0 | Admin contract                     |
+  |  7  | Comet Factory               | 0x53f65B6F9c02beE75d674A007ED51Ea6230a59E1 | Factory contract                   |
   |  8  | Rewards                     | 0x1B0e765F6224C21223AeA2af16c1C46E38885a40 | Rewards contract                   |
   |  9  | Bulker                      | 0xa397a8C2086C554B531c02E29f3291c9704B00c7 | Bulker contract                    |
   |  10 | Governor                    | 0xefeD08b791423C7D7937507Cf840E86a7ddC11c1 | Governance contract                |
@@ -712,9 +712,9 @@
   |  2  | Comet Implementation        | 0x9f12A1E87987941Daa709297317fC33052Fe1830 | Implementation contract            |
   |  3  | Comet Extension             | 0xd4eC911B8FD79139736950235a93d3ea9c3f68ed | Extension delegate contract        |
   |  4  | Configurator                | 0x316f9708bB98af7dA9c68C1C3b5e79039cD336E3 | Market configurator                |
-  |  5  | Configurator Implementation | 0xcFC1fA6b7ca982176529899D99af6473aD80DF4F | Configurator implementation        |
-  |  6  | Comet Admin                 | 0x1EC63B5883C3481134FD50D5DAebc83Ecd2E8779 | Admin contract                     |
-  |  7  | Comet Factory               | 0x1fA408992e74A42D1787E28b880C451452E8C958 | Factory contract                   |
+  |  5  | Configurator Implementation | 0x342C72E043aFB92E2425b6FDdB847eC1F4087097 | Configurator implementation        |
+  |  6  | Comet Admin                 | 0x6eAB7C2e26333037754C5EB53230CC15F2Fa6ff0 | Admin contract                     |
+  |  7  | Comet Factory               | 0x53f65B6F9c02beE75d674A007ED51Ea6230a59E1 | Factory contract                   |
   |  8  | Rewards                     | 0x1B0e765F6224C21223AeA2af16c1C46E38885a40 | Rewards contract                   |
   |  9  | Bulker                      | 0xa397a8C2086C554B531c02E29f3291c9704B00c7 | Bulker contract                    |
   |  10 | Governor                    | 0xefeD08b791423C7D7937507Cf840E86a7ddC11c1 | Governance contract                |
@@ -769,9 +769,9 @@
   |  2  | Comet Implementation        | 0xd8E843ABa728b375Acc45E47d08F1879bF7B80B9 | Implementation contract            |
   |  3  | Comet Extension             | 0xe3458a0BdBd5A413d3731595C5Eb7C4CD6a14DD1 | Extension delegate contract        |
   |  4  | Configurator                | 0x316f9708bB98af7dA9c68C1C3b5e79039cD336E3 | Market configurator                |
-  |  5  | Configurator Implementation | 0xcFC1fA6b7ca982176529899D99af6473aD80DF4F | Configurator implementation        |
-  |  6  | Comet Admin                 | 0x1EC63B5883C3481134FD50D5DAebc83Ecd2E8779 | Admin contract                     |
-  |  7  | Comet Factory               | 0x1fA408992e74A42D1787E28b880C451452E8C958 | Factory contract                   |
+  |  5  | Configurator Implementation | 0x342C72E043aFB92E2425b6FDdB847eC1F4087097 | Configurator implementation        |
+  |  6  | Comet Admin                 | 0x6eAB7C2e26333037754C5EB53230CC15F2Fa6ff0 | Admin contract                     |
+  |  7  | Comet Factory               | 0x53f65B6F9c02beE75d674A007ED51Ea6230a59E1 | Factory contract                   |
   |  8  | Rewards                     | 0x1B0e765F6224C21223AeA2af16c1C46E38885a40 | Rewards contract                   |
   |  9  | Bulker                      | 0xa397a8C2086C554B531c02E29f3291c9704B00c7 | Bulker contract                    |
   |  10 | Governor                    | 0xefeD08b791423C7D7937507Cf840E86a7ddC11c1 | Governance contract                |
@@ -832,9 +832,9 @@
   |  2  | Comet Implementation        | 0xB7f86b94E5C302E66FaFD5b61B909A9ddd573ed6 | Implementation contract            |
   |  3  | Comet Extension             | 0x4f4D5A808E2448cB12df7aC12EFb12888FD9BDd5 | Extension delegate contract        |
   |  4  | Configurator                | 0x316f9708bB98af7dA9c68C1C3b5e79039cD336E3 | Market configurator                |
-  |  5  | Configurator Implementation | 0xcFC1fA6b7ca982176529899D99af6473aD80DF4F | Configurator implementation        |
-  |  6  | Comet Admin                 | 0x1EC63B5883C3481134FD50D5DAebc83Ecd2E8779 | Admin contract                     |
-  |  7  | Comet Factory               | 0x1fA408992e74A42D1787E28b880C451452E8C958 | Factory contract                   |
+  |  5  | Configurator Implementation | 0x342C72E043aFB92E2425b6FDdB847eC1F4087097 | Configurator implementation        |
+  |  6  | Comet Admin                 | 0x6eAB7C2e26333037754C5EB53230CC15F2Fa6ff0 | Admin contract                     |
+  |  7  | Comet Factory               | 0x53f65B6F9c02beE75d674A007ED51Ea6230a59E1 | Factory contract                   |
   |  8  | Rewards                     | 0x1B0e765F6224C21223AeA2af16c1C46E38885a40 | Rewards contract                   |
   |  9  | Bulker                      | 0xa397a8C2086C554B531c02E29f3291c9704B00c7 | Bulker contract                    |
   |  10 | Governor                    | 0xefeD08b791423C7D7937507Cf840E86a7ddC11c1 | Governance contract                |
@@ -883,9 +883,9 @@
   |  2  | Comet Implementation        | 0x2a0c96f742DBe81BAb9B13628f7F070fF1a5C8f9 | Implementation contract            |
   |  3  | Comet Extension             | 0x16F3532e6AF45A2C51B6C77b1267cEF34A9cf3B3 | Extension delegate contract        |
   |  4  | Configurator                | 0x316f9708bB98af7dA9c68C1C3b5e79039cD336E3 | Market configurator                |
-  |  5  | Configurator Implementation | 0xcFC1fA6b7ca982176529899D99af6473aD80DF4F | Configurator implementation        |
-  |  6  | Comet Admin                 | 0x1EC63B5883C3481134FD50D5DAebc83Ecd2E8779 | Admin contract                     |
-  |  7  | Comet Factory               | 0xBa8F83ffFC7097CBcD89fe323D31753CfaC33867 | Factory contract                   |
+  |  5  | Configurator Implementation | 0x342C72E043aFB92E2425b6FDdB847eC1F4087097 | Configurator implementation        |
+  |  6  | Comet Admin                 | 0x6eAB7C2e26333037754C5EB53230CC15F2Fa6ff0 | Admin contract                     |
+  |  7  | Comet Factory               | 0x53f65B6F9c02beE75d674A007ED51Ea6230a59E1 | Factory contract                   |
   |  8  | Rewards                     | 0x1B0e765F6224C21223AeA2af16c1C46E38885a40 | Rewards contract                   |
   |  9  | Bulker                      | 0xa397a8C2086C554B531c02E29f3291c9704B00c7 | Bulker contract                    |
   |  10 | Governor                    | 0xefeD08b791423C7D7937507Cf840E86a7ddC11c1 | Governance contract                |
@@ -947,9 +947,9 @@
   |  2  | Comet Implementation        | 0x4881f67B54944f0f6ce11409C0A911d4fE6A23f9 | Implementation contract            |
   |  3  | Comet Extension             | 0x055E53F50B84FD91c4Be367220EFD36c3d091E1f | Extension delegate contract        |
   |  4  | Configurator                | 0x316f9708bB98af7dA9c68C1C3b5e79039cD336E3 | Market configurator                |
-  |  5  | Configurator Implementation | 0xcFC1fA6b7ca982176529899D99af6473aD80DF4F | Configurator implementation        |
-  |  6  | Comet Admin                 | 0x1EC63B5883C3481134FD50D5DAebc83Ecd2E8779 | Admin contract                     |
-  |  7  | Comet Factory               | 0xBa8F83ffFC7097CBcD89fe323D31753CfaC33867 | Factory contract                   |
+  |  5  | Configurator Implementation | 0x342C72E043aFB92E2425b6FDdB847eC1F4087097 | Configurator implementation        |
+  |  6  | Comet Admin                 | 0x6eAB7C2e26333037754C5EB53230CC15F2Fa6ff0 | Admin contract                     |
+  |  7  | Comet Factory               | 0x53f65B6F9c02beE75d674A007ED51Ea6230a59E1 | Factory contract                   |
   |  8  | Rewards                     | 0x1B0e765F6224C21223AeA2af16c1C46E38885a40 | Rewards contract                   |
   |  9  | Bulker                      | 0x2c776041CCFe903071AF44aa147368a9c8EEA518 | Bulker contract                    |
   |  10 | Governor                    | 0xefeD08b791423C7D7937507Cf840E86a7ddC11c1 | Governance contract                |
@@ -1566,4 +1566,4 @@
 
 ---
 
-*Last updated:* 2026-12-26 17:14:16.769 UTC
+*Last updated:* 2026-12-27 17:42:21.384 UTC
